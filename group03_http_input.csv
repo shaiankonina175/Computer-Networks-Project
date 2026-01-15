@@ -1,0 +1,6 @@
+msg_id,app_protocol,src_app,dst_app,message,timestamp,src_port,dst_port
+1,HTTP,client_browser,web_server,GET /index.html HTTP/1.1,0.015,80,80
+2,HTTP,web_server,client_browser,OK Content-Length: 200 400,0.05,80,80
+3,HTTP,client_browser,web_server,POST /login.php user=guest,0.1,80,80
+4,HTTP,web_server,client_browser,Unauthorized 401,0.15,80,80
+5,HTTP,client_browser,web_server,GET /style.css,0.2,80,80
